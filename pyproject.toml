@@ -1,0 +1,24 @@
+[project]
+name = "TonalCheck"
+version = "0.0.1"
+description = "Neural network for sentiment analysis of customer reviews and product approval estimation."
+authors = [
+    {name = "kaprp"}
+]
+requires-python = ">=3.11"
+
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.0",
+    "scikit-learn>=1.5",
+    "keras>=3.0"
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.1",
+]
